@@ -1,0 +1,175 @@
+{
+  "title": {
+    "media": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/ENIAC_Penn1.jpg",
+      "caption": "ENIAC — ერთ-ერთი პირველი ელექტრონული კომპიუტერი.",
+      "credit": "U.S. Army / Wikimedia Commons"
+    },
+    "text": {
+      "headline": "კომპიუტერებისა და ინტერნეტის ისტორია<br/>1946 - 2024",
+      "text": "<p>ინტერაქტიული მოგზაურობა პირველი გამოთვლითი მანქანებიდან თანამედროვე ინტერნეტსა და ხელოვნურ ინტელექტამდე.</p>"
+    }
+  },
+  "events": [
+    {
+      "media": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Eniac.jpg",
+        "caption": "ENIAC-ის ოპერატორები პენსილვანიის უნივერსიტეტში.",
+        "credit": "U.S. Army / Wikimedia Commons"
+      },
+      "start_date": {
+        "year": "1946",
+        "month": "2",
+        "day": "15"
+      },
+      "text": {
+        "headline": "ENIAC-ის შექმნა",
+        "text": "<p>პირველი ზოგადი დანიშნულების ელექტრონული ციფრული კომპიუტერი, რომელიც წამში ათასობით გამოთვლას ასრულებდა.</p>"
+      }
+    },
+    {
+      "media": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Replica-of-first-transistor.jpg",
+        "caption": "პირველი ტრანზისტორის რეპლიკა.",
+        "credit": "Bell Labs / Wikimedia Commons"
+      },
+      "start_date": {
+        "year": "1947",
+        "month": "12",
+        "day": "23"
+      },
+      "text": {
+        "headline": "ტრანზისტორის გამოგონება",
+        "text": "<p>Bell Labs-ის მეცნიერებმა გამოიგონეს ტრანზისტორი, რომელმაც ჩაანაცვლა მოუხერხებელი ვაკუუმური მილაკები და საფუძველი ჩაუყარა თანამედროვე ელექტრონიკას.</p>"
+      }
+    },
+    {
+      "media": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Arpanet_logical_map%2C_march_1977.png",
+        "caption": "ARPANET-ის ქსელის რუკა.",
+        "credit": "Wikimedia Commons"
+      },
+      "start_date": {
+        "year": "1969",
+        "month": "10",
+        "day": "29"
+      },
+      "text": {
+        "headline": "ARPANET — ინტერნეტის წინამორბედი",
+        "text": "<p>UCLA-სა და სტენფორდის კვლევით ინსტიტუტს შორის გაიგზავნა პირველი შეტყობინება პაკეტური კომუტაციის ქსელში.</p>"
+      }
+    },
+    {
+      "media": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Intel_4004.jpg",
+        "caption": "Intel 4004 მიკროპროცესორი.",
+        "credit": "Thomas Nguyen / Wikimedia Commons"
+      },
+      "start_date": {
+        "year": "1971",
+        "month": "11",
+        "day": "15"
+      },
+      "text": {
+        "headline": "პირველი კომერციული მიკროპროცესორი",
+        "text": "<p>კომპანია Intel-მა გამოუშვა 4004 ჩიპი — მსოფლიოში პირველი კომერციული მიკროპროცესორი.</p>"
+      }
+    },
+    {
+      "media": {
+        "url": "https://youtu.be/VtvjbmoDx-I",
+        "caption": "Apple Macintosh-ის ცნობილი 1984 წლის რეკლამა.",
+        "credit": "YouTube"
+      },
+      "start_date": {
+        "year": "1984",
+        "month": "1",
+        "day": "24"
+      },
+      "text": {
+        "headline": "Apple Macintosh",
+        "text": "<p>Macintosh-მა პოპულარული გახადა გრაფიკული ინტერფეისი (GUI) და მაუსი მასობრივი მომხმარებლისთვის.</p>"
+      }
+    },
+    {
+      "media": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/First_Web_Server.jpg",
+        "caption": "ტიმ ბერნერს-ლის NeXT კომპიუტერი CERN-ში — პირველი ვებ-სერვერი.",
+        "credit": "CERN / Wikimedia Commons"
+      },
+      "start_date": {
+        "year": "1989",
+        "month": "3",
+        "day": "12"
+      },
+      "text": {
+        "headline": "World Wide Web (WWW)",
+        "text": "<p>ტიმ ბერნერს-ლიმ CERN-ში წარადგინა მსოფლიო ქსელის კონცეფცია — HTTP, HTML და URL სისტემა.</p>"
+      }
+    },
+    {
+      "media": {
+        "url": "https://youtu.be/9j8P8K4c-4w",
+        "caption": "Google-ის განვითარების ისტორია.",
+        "credit": "YouTube"
+      },
+      "start_date": {
+        "year": "1998",
+        "month": "9",
+        "day": "4"
+      },
+      "text": {
+        "headline": "Google-ის დაარსება",
+        "text": "<p>ლარი პეიჯმა და სერგეი ბრინმა დააარსეს საძიებო სისტემა Google, რომელმაც ინფორმაციაზე წვდომა რადიკალურად შეცვალა.</p>"
+      }
+    },
+    {
+      "media": {
+        "url": "https://youtu.be/MnrJzXM7a6o",
+        "caption": "სტივ ჯობსი წარადგენს პირველ iPhone-ს (2007).",
+        "credit": "YouTube"
+      },
+      "start_date": {
+        "year": "2007",
+        "month": "1",
+        "day": "9"
+      },
+      "text": {
+        "headline": "პირველი iPhone",
+        "text": "<p>სმარტფონის ეპოქის დასაწყისი: Apple-მა გააერთიანა ტელეფონი, მუსიკალური პლეერი და ინტერნეტ-მოწყობილობა ერთ ეკრანში.</p>"
+      }
+    },
+    {
+      "media": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Cat03.jpg",
+        "caption": "ნეიროქსელებისა და კომპიუტერული ხედვის ეპოქა.",
+        "credit": "Wikimedia Commons"
+      },
+      "start_date": {
+        "year": "2012",
+        "month": "9",
+        "day": "30"
+      },
+      "text": {
+        "headline": "ღრმა სწავლების გარღვევა (AlexNet)",
+        "text": "<p>ImageNet-ის კონკურსში AlexNet-ის გამარჯვებამ დაიწყო თანამედროვე ღრმა სწავლებისა და ხელოვნური ინტელექტის ბუმი.</p>"
+      }
+    },
+    {
+      "media": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg",
+        "caption": "ChatGPT-ის ლოგო.",
+        "credit": "OpenAI / Wikimedia Commons"
+      },
+      "start_date": {
+        "year": "2022",
+        "month": "11",
+        "day": "30"
+      },
+      "text": {
+        "headline": "ChatGPT და გენერაციული AI",
+        "text": "<p>OpenAI-მ გაუშვა ChatGPT, რამაც დიდი ენობრივი მოდელები და გენერაციული ხელოვნური ინტელექტი ყოველდღიურ ინსტრუმენტად აქცია.</p>"
+      }
+    }
+  ]
+}
